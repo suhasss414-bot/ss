@@ -1,0 +1,4 @@
+export CODACY_API_TOKEN=<your account API token>
+export CODACY_ORGANIZATION_PROVIDER=<Git provider hosting the repository>
+export CODACY_USERNAME=<organization name or username on the Git provider>
+export CODACY_PROJECT_NAME=<repository name>
